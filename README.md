@@ -1,8 +1,10 @@
-- 👋 Hi, I’m @vrrodovalho
-- 👀 I’m interested mainly in Bioinformatics, Machine Learning and Python
-- 🌱 I’m currently learning R and PostgreSQL
-- 💞️ I’m looking to collaborate on bioinformatics-related problems.
-- 📫 How to reach me: vrrodovalho@gmail.com
+👋 Hi, I'm Vinícius Rodovalho (@vrrodovalho), Bioinformatics Researcher at LNCC, Brazil.
+
+🧬 Interested in Metagenomics, Microbial Genomics, Multi-omics, AI/ML, and Bioprospecting.
+
+💻 Working on microbial genome reconstruction (MAGs), resistomes, functional dark matter, and the discovery of novel genes and bioactive molecules.
+
+📫 vrr@lncc.br
 
 <!---
 vrrodovalho/vrrodovalho is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
